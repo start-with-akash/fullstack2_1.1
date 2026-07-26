@@ -1,0 +1,49 @@
+/* Minimalistic + Athletic Global Styles */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  background: #0b0b0b;          /* deep dark base */
+  color: #f5f5f5;              /* soft white for contrast */
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-weight: 400;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Accent colour for links, buttons, highlights */
+a,
+button,
+.accent {
+  color: #ff6b35;              /* vibrant orange – athletic vibe */
+  text-decoration: none;
+}
+
+a:hover,
+button:hover {
+  color: #ff8c5a;
+  transition: color 0.2s ease;
+}
+
+/* Optional: subtle gradient or overlay for depth */
+body::before {
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(circle at 20% 30%, rgba(255, 107, 53, 0.05), transparent 70%);
+  pointer-events: none;
+  z-index: -1;
+}
